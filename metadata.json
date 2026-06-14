@@ -1,0 +1,6 @@
+{
+  "name": "Kora AI: African Infrastructure Intelligence Platform",
+  "description": "A futuristic AI-powered intelligence platform addressing climate, agriculture, health, security, energy, corruption, smart transit, and fraud across Africa.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
